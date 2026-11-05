@@ -30,7 +30,7 @@ from typing import Any, Callable
 #: Single source of truth for the shim version. Reported on ``/props``
 #: (``masquerade.shim_version``) and ``/shim/config``; keep in sync with the
 #: ``SHIM_IMAGE`` tag used by ops/env.sample when bumping.
-DEFAULT_VERSION = "1.1.0"
+DEFAULT_VERSION = "1.1.1"
 
 #: Values accepted (lower-cased, stripped) by :func:`env_bool` as truthy.
 TRUTHY_VALUES = ("1", "true", "yes", "on")
