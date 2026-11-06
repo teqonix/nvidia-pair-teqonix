@@ -1,6 +1,6 @@
 # gufo-masquerade shim — technical documentation
 
-**Version:** 1.1.0 · **Location:** `shim/gufo_masquerade/` · **Deployment node:** `amd-ai-core-two.lan`
+**Version:** 1.1.1 · **Location:** `shim/gufo_masquerade/` · **Deployment node:** `amd-ai-core-two.lan`
 
 The shim makes **GUFO** look like a **llama.cpp router** to nVidia's
 **Personal AI Router (PAIR)**. GUFO v0.20.0 deliberately mimics llama-server's
