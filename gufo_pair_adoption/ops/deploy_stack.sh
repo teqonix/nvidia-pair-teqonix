@@ -31,7 +31,7 @@ RUN_USER="turnstone"
 # GGUF-conversion parity remain unqualified." The IQ4_NL-PROJFIX set that was
 # the previous default is NOT on the qualified list -- override deliberately
 # with GUFO_MODEL_FILE if you accept that.
-MODELS_DIR="${GUFO_MODELS_DIR:-/home/turnstone/models/Qwen3.8-Flash-Next-GGUF/UD-Q4_K_XL}"
+MODELS_DIR="${GUFO_MODELS_DIR:-/home/turnstone/models/Qwen3.8-Flash-Next-GGUF-Gufo}"
 MODEL_FILE="${GUFO_MODEL_FILE:-Qwen3.8-Flash-Next-UD-Q4_K_XL-00001-of-00004.gguf}"
 SERVED_NAME="${SERVED_MODEL_NAME:-gufo-qwen38-flash-next}"
 
