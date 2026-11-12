@@ -40,7 +40,7 @@ services:
       - serve
       - llm
       - --model
-      - /models/Qwen3.8-Flash-Next-GGUF-Gufo/UD-Q4_K_XL/${GUFO_MODEL_FILE:-model.gguf}
+      - /models/Qwen3.8-Flash-Next-GGUF-Gufo/${GUFO_MODEL_FILE:-model.gguf}
       - --mmproj
       - /models/Qwen3.8-Flash-Next-GGUF-Gufo/vision/mmproj-BF16.gguf
       - --served-model-name

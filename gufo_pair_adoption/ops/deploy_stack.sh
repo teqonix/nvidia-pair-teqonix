@@ -32,7 +32,7 @@ RUN_USER="turnstone"
 # the previous default is NOT on the qualified list -- override deliberately
 # with GUFO_MODEL_FILE if you accept that.
 MODELS_DIR="${GUFO_MODELS_DIR:-/home/turnstone/models/Qwen3.8-Flash-Next-GGUF-Gufo}"
-MODEL_FILE="${GUFO_MODEL_FILE:-Qwen3.8-Flash-Next-UD-Q4_K_XL-00001-of-00004.gguf}"
+MODEL_FILE="${GUFO_MODEL_FILE:-UD-Q4_K_XL/Qwen3.8-Flash-Next-UD-Q4_K_XL-00001-of-00004.gguf}"
 SERVED_NAME="${SERVED_MODEL_NAME:-gufo-qwen38-flash-next}"
 
 # GUFO admits by reserving the FULL configured context capacity up front.
