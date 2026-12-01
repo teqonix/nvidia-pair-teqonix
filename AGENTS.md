@@ -190,4 +190,12 @@ Windows, Linux, and macOS, on x64 and arm64.
 - [Services](services/readme.md) and [Desktop](desktop/README.md) — component
   references, each indexing its own documents
 
+## Home Lab Configuration (amd-ai-core-two.lan)
+
+For the GUFO-based engine deployment on `amd-ai-core-two.lan`, the following architecture is used:
+- **Port Mapping**: PAIR Facade (8080) $\rightarrow$ GUFO Masquerade Shim (8081) $\rightarrow$ GUFO Engine (18080).
+- **Vision Support**: Requires the `mmproj` projector to be mounted in the Podman container and passed via `--mmproj` to the `gufo serve` command.
+- **Systemd Requirement**: Configuration overrides must be placed in `zz-vision-mmproj.conf` within the systemd drop-in directory to ensure they sort last and take priority over other configurations.
+- **Troubleshooting**: See `.agents/gufo-vision-troubleshoot.md` for the full diagnostic workflow.
+
 [README.md](README.md) indexes the full documentation set in reading order.
